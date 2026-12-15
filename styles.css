@@ -885,7 +885,9 @@ body.light-theme .navbar.menu-open {
 
 .testimonios-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 880px;
+  margin: 0 auto;
   gap: 22px;
 }
 .testimonios-subtitle {
